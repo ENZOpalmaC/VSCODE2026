@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Mario Bros - VSCODE2026</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <div id="hud">
+      <span>MONEDAS: <b id="coins">0</b></span>
+      <span>PUNTOS: <b id="score">0</b></span>
+      <span>VIDAS: <b id="lives">3</b></span>
+      <span>MUNDO 1-1</span>
+    </div>
+    <canvas id="game" width="800" height="480"></canvas>
+    <div id="overlay">
+      <h1 id="overlay-title">SUPER MARIO BROS</h1>
+      <p id="overlay-text">Flechas / A-D para moverte &nbsp;·&nbsp; Espacio / W / ↑ para saltar</p>
+      <button id="start-btn">JUGAR</button>
+    </div>
+  </div>
+  <p class="controls-hint">Controles: ← → mover · ↑ / Espacio saltar · R reiniciar</p>
+  <script src="game.js"></script>
+</body>
+</html>
